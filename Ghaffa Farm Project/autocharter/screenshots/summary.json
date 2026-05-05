@@ -1,0 +1,196 @@
+[
+  {
+    "index": 0,
+    "file": "01_ghaffar_beef_price_daily.png",
+    "label": "Upload 1 Indonesia Beef: Traditional Market Price (IDR/kg, Monthly Mean)",
+    "info": {
+      "id": "ghaffar_beef_price_daily",
+      "title": "Indonesia Beef: Traditional Market Price (IDR/kg, Monthly Mean)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 119,
+      "datasets": 3,
+      "data": null
+    }
+  },
+  {
+    "index": 1,
+    "file": "02_ghaffar_beef_price_monthly.png",
+    "label": "Upload 2 Indonesia Beef: Monthly Retail Price (IDR/kg)",
+    "info": {
+      "id": "ghaffar_beef_price_monthly",
+      "title": "Indonesia Beef: Monthly Retail Price (IDR/kg)",
+      "dataShape": "categorySeries",
+      "defaultType": "line",
+      "expectedType": "line",
+      "type": "line-simple",
+      "renderedType": "line",
+      "labels": 233,
+      "datasets": null,
+      "data": 233
+    }
+  },
+  {
+    "index": 2,
+    "file": "03_ghaffar_beef_consumption.png",
+    "label": "Upload 3 Indonesia: Beef Weekly Per-Capita Consumption (g/week)",
+    "info": {
+      "id": "ghaffar_beef_consumption",
+      "title": "Indonesia: Beef Weekly Per-Capita Consumption (g/week)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 22,
+      "datasets": 3,
+      "data": null
+    }
+  },
+  {
+    "index": 3,
+    "file": "04_ghaffar_beef_livestock_national.png",
+    "label": "Upload 4 Indonesia: National Beef Cattle Livestock (Million Head)",
+    "info": {
+      "id": "ghaffar_beef_livestock_national",
+      "title": "Indonesia: National Beef Cattle Livestock (Million Head)",
+      "dataShape": "categorySeries",
+      "defaultType": "line",
+      "expectedType": "line",
+      "type": "line-simple",
+      "renderedType": "line",
+      "labels": 36,
+      "datasets": null,
+      "data": 36
+    }
+  },
+  {
+    "index": 4,
+    "file": "05_ghaffar_beef_production_national.png",
+    "label": "Upload 5 Indonesia: National Beef Meat Production (kt)",
+    "info": {
+      "id": "ghaffar_beef_production_national",
+      "title": "Indonesia: National Beef Meat Production (kt)",
+      "dataShape": "categorySeries",
+      "defaultType": "line",
+      "expectedType": "line",
+      "type": "line-simple",
+      "renderedType": "line",
+      "labels": 26,
+      "datasets": null,
+      "data": 26
+    }
+  },
+  {
+    "index": 5,
+    "file": "06_ghaffar_beef_livestock_top_provinces.png",
+    "label": "Upload 6 Indonesia: Beef Cattle Livestock — Top 5 Provinces (Head)",
+    "info": {
+      "id": "ghaffar_beef_livestock_top_provinces",
+      "title": "Indonesia: Beef Cattle Livestock — Top 5 Provinces (Head)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 36,
+      "datasets": 5,
+      "data": null
+    }
+  },
+  {
+    "index": 6,
+    "file": "07_ghaffar_beef_import_value.png",
+    "label": "Upload 7 Indonesia: Beef & Meat Import Value (USD mn, Monthly)",
+    "info": {
+      "id": "ghaffar_beef_import_value",
+      "title": "Indonesia: Beef & Meat Import Value (USD mn, Monthly)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 171,
+      "datasets": 2,
+      "data": null
+    }
+  },
+  {
+    "index": 7,
+    "file": "08_ghaffar_cattle_import.png",
+    "label": "Upload 8 Indonesia: Live Cattle Import Value by Type (USD mn, Monthly)",
+    "info": {
+      "id": "ghaffar_cattle_import",
+      "title": "Indonesia: Live Cattle Import Value by Type (USD mn, Monthly)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 82,
+      "datasets": 3,
+      "data": null
+    }
+  },
+  {
+    "index": 8,
+    "file": "09_ghaffar_macro_gdp_growth.png",
+    "label": "Upload 9 Indonesia: GDP & Productivity Growth (%, Annual)",
+    "info": {
+      "id": "ghaffar_macro_gdp_growth",
+      "title": "Indonesia: GDP & Productivity Growth (%, Annual)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 65,
+      "datasets": 3,
+      "data": null
+    }
+  },
+  {
+    "index": 9,
+    "file": "10_ghaffar_macro_population_pct.png",
+    "label": "Upload 10 Indonesia: Population Structure (% of Total, Annual)",
+    "info": {
+      "id": "ghaffar_macro_population_pct",
+      "title": "Indonesia: Population Structure (% of Total, Annual)",
+      "dataShape": "multiSeries",
+      "defaultType": "multiple-lines",
+      "intendedType": "multiple-lines",
+      "expectedType": "multiple-lines",
+      "type": "line-simple",
+      "renderedType": "multiple-lines",
+      "labels": 65,
+      "datasets": 3,
+      "data": null
+    }
+  },
+  {
+    "index": 10,
+    "file": "11_ghaffar_working_population.png",
+    "label": "Upload 11 Indonesia: Working Population (Millions, Annual Aug)",
+    "info": {
+      "id": "ghaffar_working_population",
+      "title": "Indonesia: Working Population (Millions, Annual Aug)",
+      "dataShape": "categorySeries",
+      "defaultType": "line",
+      "expectedType": "line",
+      "type": "line-simple",
+      "renderedType": "line",
+      "labels": 42,
+      "datasets": null,
+      "data": 42
+    }
+  }
+]

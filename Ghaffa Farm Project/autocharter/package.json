@@ -1,0 +1,9 @@
+{
+  "name": "ghaffar-farm-autocharter",
+  "private": true,
+  "description": "Autocharter chart gallery for Ghaffar Farm investment deck data",
+  "scripts": {
+    "serve": "node scripts/serve.js 4173",
+    "start": "node scripts/serve.js 4173"
+  }
+}

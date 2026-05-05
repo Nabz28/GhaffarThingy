@@ -1,0 +1,79 @@
+[
+  {
+    "file": "beef_price_daily.csv",
+    "title": "Indonesia Beef: Traditional Market Price (IDR/kg, Monthly Mean)",
+    "kind": "multiple-lines",
+    "rows": 119,
+    "value_cols": 3
+  },
+  {
+    "file": "beef_price_monthly.csv",
+    "title": "Indonesia Beef: Monthly Retail Price (IDR/kg)",
+    "kind": "line",
+    "rows": 233,
+    "value_cols": 1
+  },
+  {
+    "file": "beef_consumption.csv",
+    "title": "Indonesia: Beef Weekly Per-Capita Consumption (g/week)",
+    "kind": "multiple-lines",
+    "rows": 22,
+    "value_cols": 3
+  },
+  {
+    "file": "beef_livestock_national.csv",
+    "title": "Indonesia: National Beef Cattle Livestock (Million Head)",
+    "kind": "line",
+    "rows": 36,
+    "value_cols": 1
+  },
+  {
+    "file": "beef_production_national.csv",
+    "title": "Indonesia: National Beef Meat Production (kt)",
+    "kind": "line",
+    "rows": 26,
+    "value_cols": 1
+  },
+  {
+    "file": "beef_livestock_top_provinces.csv",
+    "title": "Indonesia: Beef Cattle Livestock — Top 5 Provinces (Head)",
+    "kind": "multiple-lines",
+    "rows": 36,
+    "value_cols": 5
+  },
+  {
+    "file": "beef_import_value.csv",
+    "title": "Indonesia: Beef & Meat Import Value (USD mn, Monthly)",
+    "kind": "multiple-lines",
+    "rows": 171,
+    "value_cols": 2
+  },
+  {
+    "file": "cattle_import.csv",
+    "title": "Indonesia: Live Cattle Import Value by Type (USD mn, Monthly)",
+    "kind": "multiple-lines",
+    "rows": 82,
+    "value_cols": 3
+  },
+  {
+    "file": "macro_gdp_growth.csv",
+    "title": "Indonesia: GDP & Productivity Growth (%, Annual)",
+    "kind": "multiple-lines",
+    "rows": 65,
+    "value_cols": 3
+  },
+  {
+    "file": "macro_population_pct.csv",
+    "title": "Indonesia: Population Structure (% of Total, Annual)",
+    "kind": "multiple-lines",
+    "rows": 65,
+    "value_cols": 3
+  },
+  {
+    "file": "working_population.csv",
+    "title": "Indonesia: Working Population (Millions, Annual Aug)",
+    "kind": "line",
+    "rows": 42,
+    "value_cols": 1
+  }
+]
